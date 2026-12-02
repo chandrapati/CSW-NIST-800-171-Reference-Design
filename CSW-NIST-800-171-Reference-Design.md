@@ -508,10 +508,10 @@ Map exported events to your logging standard. Minimum useful fields:
 
 ## Appendix C — Related Framework Runbooks
 
-- [NIST SP 800-53 Rev. 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md) — federal control catalog alignment at AC, AU, CM, IR, RA, SC, SI.
-- [CMMC 2.0](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/CMMC-2/CSW-CMMC-Technical-Runbook.md) — assessment-oriented CUI scope patterns and Level 2 practice mapping (verify Rev. 2 vs. Rev. 3 contract baseline).
-- [NIST SP 800-207](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Technical-Runbook.md) — Zero Trust architectural context for segmentation and telemetry.
-- [FedRAMP](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/FedRAMP/CSW-FedRAMP-Technical-Runbook.md) — when CUI processing shares infrastructure with FedRAMP-style packages.
+- [NIST SP 800-53 Rev. 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md) — federal control catalog alignment at AC, AU, CM, IR, RA, SC, SI.
+- [CMMC 2.0](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/CMMC-2/CSW-CMMC-Reference-Design.md) — assessment-oriented CUI scope patterns and Level 2 practice mapping (verify Rev. 2 vs. Rev. 3 contract baseline).
+- [NIST SP 800-207](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Reference-Design.md) — Zero Trust architectural context for segmentation and telemetry.
+- [FedRAMP](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/FedRAMP/CSW-FedRAMP-Reference-Design.md) — when CUI processing shares infrastructure with FedRAMP-style packages.
 
 ---
 
@@ -527,4 +527,4 @@ Map exported events to your logging standard. Minimum useful fields:
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
